@@ -22,7 +22,7 @@ test-mock = []
 [dependencies]
 cratonvm-types = { path = "../types", version = "0.3.0" }
 parking_lot.workspace = true
-socket2 = { version = "0.5", features = ["all"] }
+socket2 = { version = "0.6", features = ["all"] }
 native-tls = "0.2"
 rustc-hash.workspace = true
 libc = "0.2"

@@ -141,7 +141,7 @@ twox-hash = "1.6"
 # options type that 2.x exposes from `zip::write`); read paths
 # (`ZipArchive::new`, `by_name`, `ZipError`) are API-compatible.
 zip.workspace = true
-socket2 = { version = "0.5", features = ["all"] }
+socket2 = { version = "0.6", features = ["all"] }
 # libc is used unconditionally for the NIO Selector poll path: on Unix it
 # exposes `poll(2)`, on Windows it exposes `WSAPoll` through the same API
 # surface, so a single call site handles both platforms (NEW-3).
