@@ -169,7 +169,7 @@ num-bigint = "0.4"
 # elliptic-curve version).
 aes-gcm = "0.10"
 aes = "0.8"
-argon2 = "0.5.3"
+argon2 = "0.6.0"
 cbc = { version = "0.1", features = ["std"] }
 # KS-7: real JCEKS private-key entries are protected with SunJCE's proprietary
 # PBEWithMD5AndTripleDES (com.sun.crypto.provider.KeyProtector), not the JKS
