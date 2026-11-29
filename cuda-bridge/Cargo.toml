@@ -71,7 +71,7 @@ optional = true
 # still looks for `amdhip64.dll`. Linux-first; see
 # docs/known-issues/gpu/hip-windows-runtime-dll-name.md.
 [dependencies.cubecl-hip-sys]
-version = "=7.14.6085001"
+version = "=7.14.6085002"
 optional = true
 
 [dependencies.libloading]
