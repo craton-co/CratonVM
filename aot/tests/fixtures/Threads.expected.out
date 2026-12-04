@@ -1,0 +1,15 @@
+Thread not started
+false true named
+Thread-0 false NEW
+Thread-0 false TERMINATED main
+20000 20000 20000 49990000 20000 {k0=6668, k1=6668, k2=6664}
+consumed 100 sum 5050
+ready 0 started 0
+started 3
+sleep interrupted false
+main local-thread
+failing: java.lang.IllegalStateException: boom
+current thread is not owner
+true
+false
+main done true

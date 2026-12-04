@@ -1,0 +1,22 @@
+join 9223372036854775807 alive false
+join 60000 alive false
+join 0 alive false
+join 50 alive true
+notified, interrupted true
+only interrupted false
+link/file -> /target/sub/file
+link/../x -> /target/x
+link/none/../y -> /target/sub/y
+./target//sub/. -> /target/sub
+broken/z -> /broken/z
+none/.. -> 
+/
+r 0
+rw 2
+rwd 10002
+rws 4010002
+itself true
+same true true
+constant true
+java.lang.OutOfMemoryError: Java heap space in hugeArrays
+java.lang.OutOfMemoryError: Java heap space

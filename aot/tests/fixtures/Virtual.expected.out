@@ -1,0 +1,19 @@
+false main
+v1 true true TERMINATED true false
+true NEW true 5
+TERMINATED
+false true
+worker-0 worker-1 NEW
+plat true false
+IllegalArgumentException 'false' not legal for virtual threads
+499500 1000 499500
+unparked true
+interrupted false
+failing: java.lang.IllegalStateException: boom
+squares 328350
+true true
+task0 false
+task1 false
+task2 false
+task3 false
+true

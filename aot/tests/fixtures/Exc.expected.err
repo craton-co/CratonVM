@@ -1,0 +1,30 @@
+java.lang.IllegalStateException: outer
+	at Exc.main(Exc.java:187)
+Caused by: Exc$Oops: root
+	... 1 more
+Exc$Checked: wrapped
+	at Exc.rethrow(Exc.java:71)
+	at Exc.main(Exc.java:192)
+Caused by: Exc$Oops: bottom
+	at Exc.depth(Exc.java:36)
+	at Exc.depth(Exc.java:38)
+	at Exc.depth(Exc.java:38)
+	at Exc.depth(Exc.java:38)
+	at Exc.rethrow(Exc.java:69)
+	... 1 more
+Exception in thread "main" java.lang.IllegalStateException: gave up
+	at Exc.fail(Exc.java:209)
+	at Exc.fail(Exc.java:203)
+	at Exc.fail(Exc.java:203)
+	at Exc.main(Exc.java:198)
+Caused by: Exc$Checked: wrapped
+	at Exc.rethrow(Exc.java:71)
+	at Exc.fail(Exc.java:207)
+	... 3 more
+Caused by: Exc$Oops: bottom
+	at Exc.depth(Exc.java:36)
+	at Exc.depth(Exc.java:38)
+	at Exc.depth(Exc.java:38)
+	at Exc.depth(Exc.java:38)
+	at Exc.rethrow(Exc.java:69)
+	... 4 more

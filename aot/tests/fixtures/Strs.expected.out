@@ -1,0 +1,35 @@
+UTF-8 1595067028 -1213913059
+UTF-16 2124112218 1208113501
+UTF-16BE 1219677838 -467021539
+UTF-16LE -1883547311 1470134339
+UTF-32 1863383796 475288205
+UTF-32BE -1749590665 475288205
+UTF-32LE -1923781240 1116188179
+5
+4
+é
+€
+2
+él
+€😀
+true
+103094734
+12700430
+132
+true
+true
+héllo5
+true
+true
+[x=42,-7 truea€😀]
+18
+]😀€aeurt 7-,24=x[
+-123
+ff
+-9223372036854775808
+99
+c
+-4095
+2
+java.lang.StringIndexOutOfBoundsException: Range [9, 5) out of bounds for length 5
+Index -1 out of bounds for length 3

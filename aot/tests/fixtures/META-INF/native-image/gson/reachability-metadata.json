@@ -1,0 +1,68 @@
+{
+  "reflection": [
+    {
+      "type": "GsonMain$Person",
+      "allDeclaredFields": true,
+      "allDeclaredConstructors": true,
+      "condition": {
+        "typeReached": "GsonMain"
+      }
+    },
+    {
+      "type": "GsonMain$Address",
+      "allDeclaredFields": true,
+      "allDeclaredConstructors": true,
+      "condition": {
+        "typeReached": "GsonMain"
+      }
+    },
+    {
+      "type": "GsonMain$Level",
+      "allDeclaredFields": true,
+      "condition": {
+        "typeReached": "GsonMain"
+      }
+    },
+    {
+      "type": "GsonMain$Point",
+      "allDeclaredFields": true,
+      "allDeclaredMethods": true,
+      "allDeclaredConstructors": true,
+      "condition": {
+        "typeReached": "GsonMain"
+      }
+    },
+    {
+      "type": "java.lang.Class",
+      "methods": [
+        {
+          "name": "isRecord",
+          "parameterTypes": []
+        },
+        {
+          "name": "getRecordComponents",
+          "parameterTypes": []
+        }
+      ],
+      "condition": {
+        "typeReached": "GsonMain"
+      }
+    },
+    {
+      "type": "java.lang.reflect.RecordComponent",
+      "methods": [
+        {
+          "name": "getName",
+          "parameterTypes": []
+        },
+        {
+          "name": "getType",
+          "parameterTypes": []
+        }
+      ],
+      "condition": {
+        "typeReached": "GsonMain"
+      }
+    }
+  ]
+}

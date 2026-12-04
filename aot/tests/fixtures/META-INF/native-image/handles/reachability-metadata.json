@@ -1,0 +1,25 @@
+{
+  "reflection": [
+    {
+      "condition": { "typeReached": "Handles" },
+      "type": "Handles$Point",
+      "allDeclaredFields": true,
+      "allDeclaredMethods": true,
+      "allDeclaredConstructors": true
+    },
+    {
+      "condition": { "typeReached": "Handles" },
+      "type": "Handles",
+      "methods": [
+        { "name": "isEven", "parameterTypes": ["int"] },
+        { "name": "half", "parameterTypes": ["int"] },
+        { "name": "triple", "parameterTypes": ["int"] }
+      ]
+    },
+    {
+      "condition": { "typeReached": "Handles" },
+      "type": "java.lang.String",
+      "methods": [{ "name": "length", "parameterTypes": [] }]
+    }
+  ]
+}

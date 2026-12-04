@@ -1,0 +1,21 @@
+both: ann7nullSUCCESS
+java.lang.IllegalStateException: no luck true UNAVAILABLE FAILED no luck
+failure: 1
+all: [0, 1, 4, 9, 16, 25, 36, 49, 64, 81]
+any: winner
+none threw java.util.concurrent.StructuredTaskScope$FailedException: java.lang.IllegalStateException: only
+empty threw java.util.concurrent.StructuredTaskScope$FailedException: java.util.NoSuchElementException: No subtasks completed
+await all: [SUCCESS, FAILED]
+until: [SUCCESS, UNAVAILABLE]
+timeout threw java.util.concurrent.StructuredTaskScope$TimeoutException
+in time: quick [8]
+inherited: ann bob
+unbound: false false
+rebound threw java.util.concurrent.StructureViolationException: Scoped value bindings have changed
+not joined threw java.lang.IllegalStateException: join not called
+forked only threw java.lang.IllegalStateException: Owner did not join after forking
+joined twice threw java.lang.IllegalStateException: Already joined or scope is closed
+wrong thread: Current thread not owner
+out of order threw java.util.concurrent.StructureViolationException
+escaped threw java.util.concurrent.StructureViolationException
+sum: 2000

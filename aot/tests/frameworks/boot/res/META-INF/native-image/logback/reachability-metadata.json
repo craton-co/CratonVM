@@ -1,0 +1,60 @@
+{
+ "reflection": [
+  {
+   "condition": {
+    "typeReached": "org.slf4j.LoggerFactory"
+   },
+   "type": "ch.qos.logback.classic.util.DefaultJoranConfigurator",
+   "methods": [
+    {
+     "name": "<init>",
+     "parameterTypes": []
+    }
+   ]
+  },
+  {
+   "condition": {
+    "typeReached": "org.slf4j.LoggerFactory"
+   },
+   "type": "ch.qos.logback.classic.joran.SerializedModelConfigurator",
+   "methods": [
+    {
+     "name": "<init>",
+     "parameterTypes": []
+    }
+   ]
+  },
+  {
+   "condition": {
+    "typeReached": "org.slf4j.LoggerFactory"
+   },
+   "type": "ch.qos.logback.classic.BasicConfigurator",
+   "methods": [
+    {
+     "name": "<init>",
+     "parameterTypes": []
+    }
+   ]
+  },
+  {
+   "condition": {
+    "typeReached": "org.slf4j.LoggerFactory"
+   },
+   "type": "ch.qos.logback.classic.encoder.PatternLayoutEncoder",
+   "methods": [
+    {
+     "name": "<init>",
+     "parameterTypes": []
+    }
+   ]
+  }
+ ],
+ "resources": [
+  {
+   "condition": {
+    "typeReached": "org.slf4j.LoggerFactory"
+   },
+   "glob": "ch/qos/logback/**/*.properties"
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+  "reflection": [
+    {
+      "condition": { "typeReached": "Resources" },
+      "type": "Resources"
+    }
+  ],
+  "resources": [
+    {
+      "condition": { "typeReached": "Resources" },
+      "glob": "res/**"
+    }
+  ]
+}

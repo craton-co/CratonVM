@@ -1,0 +1,10 @@
+{
+  "reflection": [
+    {
+      "condition": { "typeReached": "Annos" },
+      "type": "Annos$Box",
+      "allDeclaredFields": true,
+      "allDeclaredMethods": true
+    }
+  ]
+}

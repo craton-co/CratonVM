@@ -1,0 +1,12 @@
+{
+  "reflection": [
+    {
+      "condition": { "typeReached": "Proxies" },
+      "type": { "proxy": ["Proxies$Greeter", "Proxies$Named"] }
+    },
+    {
+      "condition": { "typeReached": "Proxies" },
+      "type": { "proxy": ["Proxies$Greeter"] }
+    }
+  ]
+}

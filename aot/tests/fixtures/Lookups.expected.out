@@ -1,0 +1,15 @@
+abcd
+[]
+0
+Lookups walk:38:Lookups main:50:Lookups
+static <T extends java.lang.Comparable<T>> T Lookups.noted(T,java.util.List<? super T>,int...)
+T false first[1, 2]interface java.lang.Runnable
+java.util.List<? super T> false -
+class [I true none[3]interface java.lang.Runnable
+value none
+numbers [1, 2]
+type interface java.lang.Runnable
+true [class Lookups$Circle, class Lookups$Square] null
+abstract static sealed interface Lookups$Shape public abstract interface java.util.List<E> int[][]
+[Circle, Note, Shape, Square]
+[interface java.lang.Runnable] [interface Lookups$Shape] class [Ljava.lang.Comparable; true

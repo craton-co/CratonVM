@@ -1,0 +1,26 @@
+{
+  "reflection": [
+    {
+      "condition": { "typeReached": "Reflect" },
+      "type": "Reflect$Point",
+      "allDeclaredFields": true,
+      "allDeclaredMethods": true,
+      "allDeclaredConstructors": true
+    },
+    {
+      "condition": { "typeReached": "Reflect" },
+      "type": "Reflect$Square",
+      "allPublicConstructors": true
+    },
+    {
+      "condition": { "typeReached": "Reflect" },
+      "type": "Reflect$Shape",
+      "methods": [{ "name": "area", "parameterTypes": [] }]
+    },
+    {
+      "condition": { "typeReached": "Reflect" },
+      "type": "Reflect$Lazy",
+      "fields": [{ "name": "value" }]
+    }
+  ]
+}

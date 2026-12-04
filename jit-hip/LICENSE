@@ -1,0 +1,80 @@
+Business Source License 1.1
+
+License text copyright (c) 2017 MariaDB Corporation Ab, All Rights Reserved.
+"Business Source License" is a trademark of MariaDB Corporation Ab.
+
+Parameters
+
+Licensor:             Craton Software Company (https://craton.com.ar)
+Licensed Work:        CratonVM GPU Offload Engine
+                      (cratonvm-cuda-bridge, cratonvm-jit-cuda, cratonvm-jit-hip,
+                      cratonvm-jit-opencl, cratonvm-jit-vulkan)
+                      Copyright 2024-2026 Craton Software Company
+Additional Use Grant:
+  1. Community Tier (Free of Charge):
+     You may make production and non-production use of the Licensed Work without
+     a commercial license only under the following conditions:
+     (a) Unlimited non-production use, including local development, CI/CD,
+         staging, benchmarking, and evaluation.
+     (b) Unlimited academic, research, and personal use.
+     (c) Production use by an entity with under $2,000,000 USD in annual
+         revenue, strictly capped at one (1) GPU total across the entire
+         organization (across all hosts, containers, pods, and workers; never
+         "per pod").
+  2. Commercial License Required:
+     A separate paid commercial license from Craton Software Company is
+     required if any of the following apply:
+     (a) Production use by any entity with $2,000,000 USD or more in annual
+         revenue (even on a single GPU, such as an H100 or B200); or
+     (b) Any organization running more than one (1) GPU total across all
+         CratonVM instances, pods, or Spark workers; or
+     (c) Use requiring multi-GPU NVLink scheduling, deterministic low-latency
+         VRAM GC tuning, GPU profiling, signed CVE-patched binaries, or a 24/7
+         SLA.
+
+Change Date:          Four (4) years from the date of first publication of each
+                      release version of the Licensed Work.
+Change License:       GNU General Public License version 2.0 only, with the
+                      Classpath Exception 2.0
+                      (SPDX: GPL-2.0-only WITH Classpath-exception-2.0)
+
+Terms
+
+The Licensor hereby grants you the right to copy, modify, create derivative
+works, redistribute, and make non-production use of the Licensed Work. The
+Licensor may make Production Use of the Licensed Work, provided you do so in
+compliance with the Additional Use Grant above.
+
+You may use the Licensed Work for Production Use only if your use is permitted
+by the Additional Use Grant above, or if you have obtained a separate
+commercial license from the Licensor.
+
+Effective on the Change Date, or the fourth anniversary of the first publicly
+available distribution of a specific version of the Licensed Work under this
+License, whichever comes first, the Licensor hereby grants you rights under
+the Change License, and the Licensed Work shall be governed by the Change
+License.
+
+If your use of the Licensed Work does not comply with the terms of this
+License, you must immediately cease all use of the Licensed Work and destroy
+all copies in your possession or control.
+
+Disclaimer of Warranty and Limitation of Liability
+
+THE LICENSED WORK IS PROVIDED ON AN "AS IS" BASIS, WITHOUT WARRANTIES OR
+CONDITIONS OF ANY KIND, EITHER EXPRESS OR IMPLIED, INCLUDING, WITHOUT
+LIMITATION, ANY WARRANTIES OR CONDITIONS OF TITLE, NON-INFRINGEMENT,
+MERCHANTABILITY, OR FITNESS FOR A PARTICULAR PURPOSE. YOU ARE SOLELY
+RESPONSIBLE FOR DETERMINING THE APPROPRIATENESS OF USING OR REDISTRIBUTING
+THE LICENSED WORK AND ASSUME ANY RISKS ASSOCIATED WITH YOUR EXERCISE OF
+PERMISSIONS UNDER THIS LICENSE.
+
+IN NO EVENT AND UNDER NO LEGAL THEORY, WHETHER IN TORT (INCLUDING NEGLIGENCE),
+CONTRACT, OR OTHERWISE, UNLESS REQUIRED BY APPLICABLE LAW (SUCH AS DELIBERATE
+AND GROSSLY NEGLIGENT ACTS) OR AGREED TO IN WRITING, SHALL THE LICENSOR BE
+LIABLE TO YOU FOR DAMAGES, INCLUDING ANY DIRECT, INDIRECT, SPECIAL, INCIDENTAL,
+OR CONSEQUENTIAL DAMAGES OF ANY CHARACTER ARISING AS A RESULT OF THIS LICENSE
+OR OUT OF THE USE OR INABILITY TO USE THE LICENSED WORK (INCLUDING BUT NOT
+LIMITED TO DAMAGES FOR LOSS OF GOODWILL, WORK STOPPAGE, COMPUTER FAILURE OR
+MALFUNCTION, OR ANY AND ALL OTHER COMMERCIAL DAMAGES OR LOSSES), EVEN IF THE
+LICENSOR HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.

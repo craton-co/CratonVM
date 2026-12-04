@@ -1,0 +1,22 @@
+hi bob 7 5 default routed named
+proxy! 42 true false
+jdk.proxy1.$Proxy0 true true true public final [interface Proxies$Greeter, interface Proxies$Named] java.lang.reflect.Proxy
+IOException declared
+Greeter.greet[bob]
+Greeter.countnull
+Greeter.sum[2, 3]
+Greeter.twice[x]
+Named.namenull
+Object.toStringnull
+Object.hashCodenull
+Object.toStringnull
+Object.equals[proxy!]
+Object.equals[x]
+Greeter.failnull
+jdk.proxy1.$Proxy1 true
+NullPointerException Cannot invoke "java.lang.Integer.intValue()" because the return value of "java.lang.reflect.InvocationHandler.invoke(Object, java.lang.reflect.Method, Object[])" is null
+ClassCastException class java.lang.Integer cannot be cast to class java.lang.String (java.lang.Integer and java.lang.String are in module java.base of loader 'bootstrap')
+UndeclaredThrowableException java.lang.Exception: undeclared
+IllegalStateException runtime
+true false
+IllegalArgumentException not a proxy instance

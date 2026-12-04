@@ -1,0 +1,12 @@
+[Ljava.lang.String; [Ljava.lang.String; [Ljava.lang.Integer;
+true true false true true true
+false true true
+java.lang.ArrayStoreException: java.lang.Integer
+java.lang.Double 7
+[null, still a string]
+arraycopy: element type mismatch: can not cast one of the elements of java.lang.Object[] to the type of the destination array, java.lang.String
+[null, still a string] [null, still a string]
+[Ljava.lang.String; [Ljava.lang.String; [Ljava.lang.String; [Ljava.lang.String;
+java.lang.String int [Ljava.lang.String;
+[[Ljava.lang.String; [Ljava.lang.String; [[[I [I corner true
+class [Ljava.lang.Object; cannot be cast to class [Ljava.lang.String; ([Ljava.lang.Object; and [Ljava.lang.String; are in module java.base of loader 'bootstrap')

@@ -1,0 +1,6 @@
+gone: SocketException
+HTTP/1.1 200 OK | Hello from a virtual thread
+HTTP/1.1 200 OK | POST:some text
+HTTP/1.1 404 Not Found | no /nowhere
+1000 of 1000 answers right, 1003 requests served
+java.net.ConnectException: Connection refused

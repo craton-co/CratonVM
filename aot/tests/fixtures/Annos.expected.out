@@ -1,0 +1,13 @@
+a \ "box"
+é [] class [I DAYS none 2y 0.5 10
+interface Annos$Info true true
+0 1 false 0
+content: java.util.List<? extends T> @Annos.Tag(name="content")
+byName: java.util.Map<java.lang.String, java.util.List<int[]>> -
+plain: int -
+java.util.List<T> [T[], java.util.Map<java.lang.String, ? super E>] [E] [E] maker
+Annos$Box<java.lang.String> [T] java.lang.Comparable<T>
+java.util.Map<java.lang.String, java.util.List<java.lang.Integer>>
+java.util.ArrayList<java.lang.String>[]
+true class Annos true class Annos false
+@Annos.Info(unit=DAYS, sizes={}, tag=@Annos.Tag(name="none"), type=int[].class, mark='\n', tags={@Annos.Tag(name="x"), @Annos.Tag(name="y")}, ratio=0.5, value="a \\ \"box\"\n\u00e9")

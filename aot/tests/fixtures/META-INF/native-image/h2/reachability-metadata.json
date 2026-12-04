@@ -1,0 +1,9 @@
+{
+  "reflection": [
+    {
+      "condition": { "typeReached": "H2Main" },
+      "type": "H2Main",
+      "methods": [{ "name": "triple", "parameterTypes": ["int"] }]
+    }
+  ]
+}

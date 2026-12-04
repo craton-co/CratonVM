@@ -1,0 +1,18 @@
+caught bottom code 7
+try done finally
+try catch(inner) finally
+finally rethrew lost
+npe: Cannot read field "v" because "box" is null
+aioobe: Index 5 out of bounds for length 2
+arith: java.lang.ArithmeticException: / by zero
+cce: class java.lang.String cannot be cast to class Exc$Box (java.lang.String is in module java.base of loader 'bootstrap'; Exc$Box is in unnamed module of loader 'app')
+negative: -3
+arith index runtime error throwable
+churn 201 199000 3
+init failed: java.lang.ArrayIndexOutOfBoundsException: Index 2 out of bounds for length 1
+then: Could not initialize class Exc$Bad
+monitor released: in monitor
+self cause: Self-causation not permitted
+cause of outer: root
+checked wrapped <- bottom
+now uncaught

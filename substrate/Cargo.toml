@@ -1,0 +1,27 @@
+[package]
+name = "cratonvm-substrate"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+authors.workspace = true
+license.workspace = true
+description = "Lean runtime linked into CratonVM native images"
+repository.workspace = true
+homepage.workspace = true
+documentation.workspace = true
+keywords.workspace = true
+categories.workspace = true
+publish = false
+
+[lib]
+# rlib for the image builder (which writes the formats defined here),
+# staticlib for the system linker that produces the native image.
+crate-type = ["rlib", "staticlib"]
+
+[dependencies]
+cratonvm-types = { path = "../types", version = "0.3.0" }
+# As native-builtins: stock zlib, whose output is the JDK's byte for byte.
+libz-sys = { version = "1.1.29", features = ["static"] }
+
+[lints]
+workspace = true

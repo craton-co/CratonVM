@@ -1,0 +1,12 @@
+7 -2 9 2 -4
+8 -2147483648 64 31 -1 -1 2
+6 64 72057594037927936 1
+5 3 9 1 0 0 
+7 7 5 3 1 7 
+npe: must not be null
+arraycopy: last source index 7 out of bounds for int[4]
+arraycopy: source index -1 out of bounds for int[4]
+arraycopy: length -1 is negative
+arraycopy: type mismatch: can not copy int[] into long[]
+arraycopy: type mismatch: can not copy object array[] into boolean[]
+a java.base interface

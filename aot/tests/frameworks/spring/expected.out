@@ -1,0 +1,16 @@
+open 42 [a, b, c]
+Good day, Ada! ADA!!! 2 [loud, springMain.Polite]
+Good day, Bob! BOB!!! 2 [loud, springMain.Polite]
+1:Ada 2:Bob senior 
+Person[name=Grace, age=85] true
+1 2
+<greet Good day, proxy!>
+Bye Eve, see you in 3 days
+expensive made
+worker-#49 true
+0 2
+race is 86
+3
+true
+NoSuchBeanDefinitionException: No bean named 'missing' available
+closed after 2
