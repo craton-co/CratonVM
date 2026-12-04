@@ -1,0 +1,269 @@
+// SPDX-License-Identifier: GPL-2.0-only WITH Classpath-exception-2.0
+// Copyright 2024-2026 Craton Software Company
+
+//! Render every kernel the PTX front end lowers from jit-cuda's fixtures
+//! as SPIR-V, record which ones render and why the rest are refused, and
+//! validate each rendered module with `spirv-val` when it is available.
+//!
+//! The manifest is a coverage ledger and change detector, not a
+//! correctness test: `cuda-bridge`'s `vulkan_module_it` runs kernels on
+//! a device. `spirv-val` (Android NDK `shader-tools`, Vulkan SDK, or
+//! distro `spirv-tools`) is found through `SPIRV_VAL` or `PATH`.
+//!
+//! Re-record with `GPU_GOLDEN_BLESS=1 cargo test -p cratonvm-jit-vulkan`.
+
+use std::path::{Path, PathBuf};
+use std::process::Command;
+
+use cratonvm_jit_cuda::analyzer::{analyze_with_annotations_and_pool, OffloadVerdict};
+use cratonvm_jit_cuda::annotations::{
+    read_method_annotations, AdmissionFlags, GpuKernelAttrs, MethodAnnotations,
+};
+use cratonvm_jit_cuda::lowering::lower_method_with_pool;
+use cratonvm_jit_vulkan::{render_module, VulkanModule, VulkanTarget};
+
+const GOLDEN_SM: (u32, u32) = (7, 5);
+
+fn manifest_path() -> PathBuf {
+    Path::new(env!("CARGO_MANIFEST_DIR")).join("tests/golden/vulkan/manifest.txt")
+}
+
+fn classes_under(root: &Path, out: &mut Vec<PathBuf>) {
+    let Ok(entries) = std::fs::read_dir(root) else {
+        return;
+    };
+    for e in entries.flatten() {
+        let p = e.path();
+        if p.is_dir() {
+            classes_under(&p, out);
+        } else if p.extension().is_some_and(|x| x == "class") {
+            out.push(p);
+        }
+    }
+}
+
+/// Every admission loosening, preserving `@GpuExclude`: the same set
+/// `jit_cuda::golden` and jit-hip cover.
+fn loosened(real: &MethodAnnotations) -> MethodAnnotations {
+    MethodAnnotations {
+        gpu_kernel: Some(GpuKernelAttrs {
+            admit: AdmissionFlags {
+                allocation: true,
+                unguarded_integer_division: true,
+                approximate_float_remainder: true,
+                intrinsic_calls: true,
+            },
+            ..real.gpu_kernel.clone().unwrap_or_default()
+        }),
+        gpu_exclude: real.gpu_exclude.clone(),
+    }
+}
+
+fn sanitise(d: &str) -> String {
+    d.chars()
+        .map(|c| if "()[/;".contains(c) { '_' } else { c })
+        .collect()
+}
+
+/// `(stem, rendered module or refusal)` for every lowered fixture method.
+fn render_all(target: &VulkanTarget) -> Vec<(String, Result<VulkanModule, String>)> {
+    let root = PathBuf::from(env!("JIT_CUDA_FIXTURE_DIR"));
+    let mut paths = Vec::new();
+    classes_under(&root, &mut paths);
+    paths.sort();
+    let mut out = Vec::new();
+    for path in paths {
+        let Ok(bytes) = std::fs::read(&path) else {
+            continue;
+        };
+        let Ok(mut class) = cratonvm_reader::class_reader::read_class(&bytes) else {
+            continue;
+        };
+        for m in class.methods.iter_mut() {
+            for a in m.attributes.iter_mut() {
+                if a.name() == "Code" {
+                    let _ = a.decode(&class.constant_pool);
+                }
+            }
+        }
+        let class_name = path
+            .strip_prefix(&root)
+            .unwrap_or(&path)
+            .with_extension("")
+            .to_string_lossy()
+            .replace('\\', "/");
+        let cp = &class.constant_pool;
+        for method in &class.methods {
+            let decoded: Vec<_> = method
+                .attributes
+                .iter()
+                .filter_map(|la| la.clone().decode(cp).ok().cloned())
+                .collect();
+            let anns = read_method_annotations(&decoded, cp);
+            let (sig, suffix) = match analyze_with_annotations_and_pool(method, &anns, cp) {
+                OffloadVerdict::Eligible(s) => (s, ""),
+                OffloadVerdict::Rejected(_) => {
+                    match analyze_with_annotations_and_pool(method, &loosened(&anns), cp) {
+                        OffloadVerdict::Eligible(s) => (s, "@loosened"),
+                        OffloadVerdict::Rejected(_) => continue,
+                    }
+                }
+            };
+            let Ok(module) =
+                lower_method_with_pool(&class_name, method, cp, &sig, GOLDEN_SM.0, GOLDEN_SM.1)
+            else {
+                continue;
+            };
+            let stem = format!(
+                "{}__{}__{}{suffix}",
+                class_name.replace('/', "_"),
+                method.name,
+                sanitise(&method.descriptor)
+            );
+            out.push((
+                stem,
+                render_module(&module, target).map_err(|e| e.to_string()),
+            ));
+        }
+    }
+    out.sort_by(|a, b| a.0.cmp(&b.0));
+    out
+}
+
+fn manifest(entries: &[(String, Result<VulkanModule, String>)]) -> String {
+    let ok = entries.iter().filter(|e| e.1.is_ok()).count();
+    let mut s = format!(
+        "# Generated by `GPU_GOLDEN_BLESS=1 cargo test -p cratonvm-jit-vulkan`.\n\
+         # Vulkan coverage: {ok} of {} kernels the PTX path lowers, rendered\n\
+         # for a device with fp64, int64 and float controls, approx math off.\n\
+         # A `refused` kernel runs on the CPU; the reason names what is missing.\n",
+        entries.len()
+    );
+    for (stem, r) in entries {
+        match r {
+            Ok(_) => s.push_str(&format!("{stem}\trendered\n")),
+            Err(why) => s.push_str(&format!("{stem}\trefused: {}\n", why.replace('\n', " "))),
+        }
+    }
+    s
+}
+
+#[test]
+fn every_lowered_fixture_matches_the_recorded_manifest() {
+    let entries = render_all(&VulkanTarget::default());
+    assert!(
+        !entries.is_empty(),
+        "no fixture lowered: the test would prove nothing"
+    );
+    let text = manifest(&entries);
+    let bless = std::env::var("GPU_GOLDEN_BLESS").is_ok_and(|v| v == "1");
+    if bless {
+        std::fs::create_dir_all(manifest_path().parent().unwrap()).unwrap();
+        std::fs::write(manifest_path(), &text).unwrap();
+    }
+    let recorded = std::fs::read_to_string(manifest_path())
+        .expect("no manifest; record with GPU_GOLDEN_BLESS=1");
+    let fixture_root = PathBuf::from(env!("JIT_CUDA_FIXTURE_DIR"));
+    let recorded = if !bless && !fixture_root.join("gpu").join("annotations").is_dir() {
+        eprintln!(
+            "SKIP optional gpu_annotations_* Vulkan manifest rows: craton-gpu annotations \
+             were not built at compile time (set CRATON_GPU_JAVA_SRC to check them)."
+        );
+        let kept: Vec<&str> = recorded
+            .lines()
+            .filter(|l| !l.starts_with("gpu_annotations_"))
+            .collect();
+        let data_rows: Vec<&&str> = kept.iter().filter(|l| !l.starts_with('#')).collect();
+        let ok = data_rows
+            .iter()
+            .filter(|l| l.ends_with("\trendered"))
+            .count();
+        let total = data_rows.len();
+        kept.into_iter()
+            .map(|l| {
+                if l.starts_with("# Vulkan coverage: ") {
+                    format!(
+                        "# Vulkan coverage: {ok} of {total} kernels the PTX path lowers, rendered\n"
+                    )
+                } else {
+                    format!("{l}\n")
+                }
+            })
+            .collect()
+    } else {
+        recorded
+    };
+    assert_eq!(
+        text, recorded,
+        "Vulkan coverage changed; refused -> rendered is progress, the reverse a regression. \
+         Re-record with GPU_GOLDEN_BLESS=1."
+    );
+    assert!(
+        entries
+            .iter()
+            .any(|(s, r)| s.contains("EligibleVectorAdd") && r.is_ok()),
+        "the canonical elementwise kernel must render"
+    );
+}
+
+fn spirv_val() -> Option<PathBuf> {
+    if let Some(p) = std::env::var_os("SPIRV_VAL") {
+        return Some(PathBuf::from(p));
+    }
+    Command::new("spirv-val")
+        .arg("--version")
+        .output()
+        .ok()
+        .filter(|o| o.status.success())
+        .map(|_| PathBuf::from("spirv-val"))
+}
+
+/// Every module the renderer produces is valid Vulkan 1.1 SPIR-V, for a
+/// strict target and for an approx-math target without fp64/float controls
+/// (the shape of a Mali / Adreno phone GPU).
+#[test]
+fn every_rendered_module_passes_spirv_val() {
+    let Some(val) = spirv_val() else {
+        eprintln!("SKIP: spirv-val not found (set SPIRV_VAL or put it on PATH)");
+        return;
+    };
+    let phone = VulkanTarget {
+        float64: false,
+        float_controls_f32: false,
+        float_controls_f64: false,
+        approx_math: true,
+        ..VulkanTarget::default()
+    };
+    let dir = PathBuf::from(env!("CARGO_TARGET_TMPDIR")).join("spirv-val");
+    std::fs::create_dir_all(&dir).unwrap();
+    let mut failures = Vec::new();
+    let mut checked = 0;
+    for (tag, target) in [("strict", VulkanTarget::default()), ("phone", phone)] {
+        for (stem, r) in render_all(&target) {
+            let Ok(m) = r else { continue };
+            let file = dir.join(format!("{stem}.{tag}.spv"));
+            let bytes: Vec<u8> = m.words.iter().flat_map(|w| w.to_le_bytes()).collect();
+            std::fs::write(&file, bytes).unwrap();
+            let out = Command::new(&val)
+                .args(["--target-env", "vulkan1.1"])
+                .arg(&file)
+                .output()
+                .expect("run spirv-val");
+            checked += 1;
+            if !out.status.success() {
+                failures.push(format!(
+                    "{stem} ({tag}): {}{}",
+                    String::from_utf8_lossy(&out.stdout),
+                    String::from_utf8_lossy(&out.stderr)
+                ));
+            }
+        }
+    }
+    assert!(checked > 0);
+    assert!(
+        failures.is_empty(),
+        "{} invalid modules:\n{}",
+        failures.len(),
+        failures.join("\n")
+    );
+}

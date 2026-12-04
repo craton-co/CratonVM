@@ -1,0 +1,2 @@
+Exception in thread "main" java.lang.ClassCastException: class Cast$C cannot be cast to class Cast$B (Cast$C and Cast$B are in unnamed module of loader 'app')
+	at Cast.main(Cast.java:8)

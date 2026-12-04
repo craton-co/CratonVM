@@ -1,0 +1,9 @@
+{"name":"Ada \"the first\"","age":36,"score":9.5,"active":true,"e_mail":"ada@example.com","tags":["math","code"],"counts":{"a":1},"address":{"street":"Main","number":7},"level":"top","numbers":[1,2,3]}
+Ada "the first" 36 9.5 true ada@example.com hidden [math, code] {a=1} Main7 HIGH 3
+Point[x=3, y=4, label=p] {"x":3,"y":4,"label":"p"}
+2 Point[x=5, y=6, label=z]
+4 {"k":[1,2.5,null,true],"s":"t"}
+{
+  "one": 1
+}
+java.lang.NumberFormatException: For input string: "x"

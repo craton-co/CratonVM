@@ -1,0 +1,4 @@
+round 0: java.lang.StackOverflowError deep=true
+round 1: java.lang.StackOverflowError deep=true
+round 2: java.lang.StackOverflowError deep=true
+recovered

@@ -1,0 +1,18 @@
+nobody/-
+java.util.NoSuchElementException: ScopedValue not bound
+java.lang.IllegalStateException: no user
+ann/-
+bob/2
+ann/-
+nobody/-
+1276
+cat9
+java.util.NoSuchElementException: No mapping present
+from cat/9, then nobody/-
+overflow, then nobody/-
+true null
+4950000
+virtual nobody/-
+platform nobody/-
+executor nobody/-
+5000

@@ -1,0 +1,2 @@
+Exception in thread "main" java.lang.NullPointerException: Cannot invoke "NpeCall.get(int, String)" because the return value of "NpeCall.make()" is null
+	at NpeCall.main(NpeCall.java:5)

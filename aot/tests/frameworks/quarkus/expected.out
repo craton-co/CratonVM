@@ -1,0 +1,23 @@
+open
+201 application/json;charset=UTF-8 POST http://localhost/items/1 {"id":1,"name":"Hammer","price":12.50,"kind":"TOOL","since":"2024-02-29","tags":["iron","über"]}
+201 application/json;charset=UTF-8 POST http://localhost/items/2 {"id":2,"name":"Yo-yo","price":3,"kind":"TOY","since":null,"tags":null}
+200 application/json;charset=UTF-8 GET  [{"id":1,"name":"Hammer","price":12.50,"kind":"TOOL","since":"2024-02-29","tags":["iron","über"]},{"id":2,"name":"Yo-yo","price":3,"kind":"TOY","since":null,"tags":null}]
+200 application/json;charset=UTF-8 GET  [{"id":2,"name":"Yo-yo","price":3,"kind":"TOY","since":null,"tags":null}]
+200 application/json;charset=UTF-8 GET  {"id":1,"name":"Hammer","price":12.50,"kind":"TOOL","since":"2024-02-29","tags":["iron","über"]}
+404 application/json;charset=UTF-8 GET  {"error":"no item 99"}
+204 - DELETE  
+400 - POST  
+200 text/plain;charset=UTF-8 GET  me at Corner [a, b] false
+200 text/plain;charset=UTF-8 GET  later
+418 - GET  
+404 text/html; charset=utf-8 -  <html><body><h1>Resource not found</h1></body></html>
+answered 500
+INFO [Main] sold 1 items
+WARN [Main] with a problem: java.lang.IllegalStateException: fine
+	at shop.Main.run(Main.java:227)
+	at shop.Main_ClientProxy.run(Unknown Source)
+	at io.quarkus.runtime.ApplicationLifecycleManager.run(ApplicationLifecycleManager.java:149)
+	at io.quarkus.runtime.Quarkus.run(Quarkus.java:79)
+	at io.quarkus.runtime.Quarkus.run(Quarkus.java:50)
+	at shop.Main.main(Main.java:232)
+

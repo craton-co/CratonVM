@@ -1,0 +1,26 @@
+(int,long)int (IJ)I 2 int long [int, long]
+(int,long)void (String,int,long)int (long)int (int,long,Object)int (Integer,Long)Integer (Object,Object)Object true true
+(Object,Object)Object ()void
+(int,long)Point Point(3,4) 1
+37 MethodHandle(Point,int,long)int (Point,int,long)int
+10 10 18 22
+a/42
+(int,long)int 9
+(Object)String pre/x
+(String,int,Object)String a/b
+(String,Object)int 5
+5 21
+6
+k 5 ()String (int)int
+7 40 (Point)int (Point,int)void ()int (int)void
+secret7
+(Point,int,long)int 11
+(Object,Object,Object)Object 13
+WrongMethodTypeException handle's method type (Point,int,long)int but found (Point,int,int)int
+WrongMethodTypeException cannot convert MethodHandle(String,Object)String to (int,int)String
+ClassCastException Cannot cast java.lang.String to Handles$Point
+NoSuchMethodException no such method: Handles$Point.nope()void/invokeVirtual
+IllegalAccessException no such method: Handles$Point.sum(int,long)int/invokeStatic
+NoSuchFieldException no such field: Handles$Point.missing/int/getField
+IllegalStateException failed 7
+WrongMethodTypeException cannot convert MethodHandle(Point,int,long)int to (Object,Object)Object

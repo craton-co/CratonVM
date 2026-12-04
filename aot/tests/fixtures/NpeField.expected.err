@@ -1,0 +1,2 @@
+Exception in thread "main" java.lang.NullPointerException: Cannot read field "x" because "a.next" is null
+	at NpeField.main(NpeField.java:8)

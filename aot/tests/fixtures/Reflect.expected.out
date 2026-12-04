@@ -1,0 +1,43 @@
+Reflect$Point Point public static super=java.lang.Object [interface Reflect$Shape]
+true
+private static final java.lang.String Reflect$Point.ORIGIN | java.lang.String private static final
+public static int Reflect$Point.created | int public static
+private java.lang.String Reflect$Point.label | java.lang.String private
+final double Reflect$Point.weight | double final
+public int Reflect$Point.x | int public
+protected long Reflect$Point.y | long protected
+private java.lang.String Reflect$Point.label() | label 0 java.lang.String []
+protected void Reflect$Point.fail(java.lang.String) throws java.io.IOException | fail 1 void [class java.io.IOException]
+public double Reflect$Point.area() | area 0 double []
+public int Reflect$Point.sum(int,long) | sum 2 int []
+public java.lang.String Reflect$Point.toString() | toString 0 java.lang.String []
+public static java.lang.String Reflect$Point.join(java.lang.String,java.lang.Object) | join 2 java.lang.String []
+private Reflect$Point(java.lang.String) | [class java.lang.String]
+public Reflect$Point() | []
+public Reflect$Point(int,long) | [int, long]
+Point(3,4,p) created=1
+37
+10
+a/42
+p
+Point(0,0,p) Point(0,0,n)
+9 9 9 9.0
+11
+Point(9,11,L) L
+100 100
+1.5
+4.0 true false true true public static final
+4.0
+before Lazy
+Lazy initialized
+7
+NoSuchMethodException Reflect$Point.fail(java.lang.String)
+InvocationTargetException java.io.IOException: io
+IllegalArgumentException wrong number of arguments: 1 expected: 2
+IllegalArgumentException argument type mismatch
+IllegalArgumentException object of type java.lang.String is not an instance of Reflect$Point
+NullPointerException
+IllegalArgumentException Can not set int field Reflect$Point.x to java.lang.String
+NoSuchFieldException missing
+NoSuchMethodException Reflect$Point.<init>(double)
+ClassNotFoundException Reflect$Missing

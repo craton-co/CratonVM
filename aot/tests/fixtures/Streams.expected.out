@@ -1,0 +1,19 @@
+[25, 9, 1, 81, 49]
+[1, 2, 3, 5, 7, 8, 9]
+35 9 35 7
+[1, 4, 9, 16, 25]
+18 18.0
+[1, 2, 4, 8, 16, 32, 64, 128, 256, 512]
+[a, b, c]
+true true true
+Optional[8] 9 false
+{Lima=[Eve], Oslo=[Ann, Cid], Rome=[Bob, Dee]}
+{false=3, true=2}
+IntSummaryStatistics{count=5, sum=151, min=22, average=30.200000, max=41}
+[Ann, Bob, Cid, Dee, Eve] {Ann=34, Bob=25, Cid=41, Dee=29, Eve=22}
+[1, 2, 3]
+[1, 2, 3]
+[2, 3, 4, 6, 8, 9, 10]
+abc 2
+body failed 1 close failed
+stream has already been operated upon or closed

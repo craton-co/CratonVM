@@ -1,0 +1,23 @@
+start
+Base initialized
+Square initialized
+rect 3x4 with area 12
+square(rect 5x5) with area 25
+shape#3 with area 21
+rect 10x20 with area 200
+total 258, created 4
+rects=3 square side 5 isTri=false
+sum of squares 385
+fib[19]=4181
+1099511627816 Ja -56 4464 true false
+?,Mon,Tue,Wed,?
+6
+52
+7
+21
+18
+81
+99
+null=null char=x long=-9223372036854775808 neg=-40
+counter 42
+alpha/null args=0

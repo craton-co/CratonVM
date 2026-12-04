@@ -1,0 +1,907 @@
+{
+ "reflection": [
+  {
+   "type": "sun.misc.Unsafe",
+   "allDeclaredMethods": true,
+   "fields": [
+    {
+     "name": "theUnsafe"
+    }
+   ],
+   "condition": {
+    "typeReached": "NettyMain"
+   }
+  },
+  {
+   "type": "java.nio.Buffer",
+   "fields": [
+    {
+     "name": "address"
+    }
+   ],
+   "condition": {
+    "typeReached": "NettyMain"
+   }
+  },
+  {
+   "type": "java.nio.Bits",
+   "methods": [
+    {
+     "name": "unaligned"
+    }
+   ],
+   "condition": {
+    "typeReached": "NettyMain"
+   }
+  },
+  {
+   "type": "java.nio.DirectByteBuffer",
+   "methods": [
+    {
+     "name": "<init>",
+     "parameterTypes": [
+      "long",
+      "int"
+     ]
+    },
+    {
+     "name": "<init>",
+     "parameterTypes": [
+      "long",
+      "long"
+     ]
+    }
+   ],
+   "condition": {
+    "typeReached": "NettyMain"
+   }
+  },
+  {
+   "type": "java.nio.ByteBuffer",
+   "methods": [
+    {
+     "name": "alignedSlice"
+    }
+   ],
+   "condition": {
+    "typeReached": "NettyMain"
+   }
+  },
+  {
+   "type": "jdk.internal.misc.Unsafe",
+   "methods": [
+    {
+     "name": "getUnsafe"
+    },
+    {
+     "name": "allocateUninitializedArray"
+    }
+   ],
+   "condition": {
+    "typeReached": "NettyMain"
+   }
+  },
+  {
+   "type": "java.lang.Thread",
+   "methods": [
+    {
+     "name": "isVirtual"
+    },
+    {
+     "name": "ofVirtual"
+    }
+   ],
+   "condition": {
+    "typeReached": "NettyMain"
+   }
+  },
+  {
+   "type": "java.lang.ProcessHandle",
+   "methods": [
+    {
+     "name": "current"
+    },
+    {
+     "name": "pid"
+    }
+   ],
+   "condition": {
+    "typeReached": "NettyMain"
+   }
+  },
+  {
+   "type": "io.netty.buffer.AbstractByteBufAllocator",
+   "queryAllDeclaredMethods": true,
+   "condition": {
+    "typeReached": "NettyMain"
+   }
+  },
+  {
+   "type": "io.netty.buffer.AdvancedLeakAwareByteBuf",
+   "queryAllDeclaredMethods": true,
+   "condition": {
+    "typeReached": "NettyMain"
+   }
+  },
+  {
+   "type": "io.netty.util.ReferenceCountUtil",
+   "queryAllDeclaredMethods": true,
+   "condition": {
+    "typeReached": "NettyMain"
+   }
+  },
+  {
+   "type": "io.netty.channel.socket.nio.NioServerSocketChannel",
+   "methods": [
+    {
+     "name": "<init>",
+     "parameterTypes": []
+    }
+   ],
+   "condition": {
+    "typeReached": "NettyMain"
+   }
+  },
+  {
+   "type": "io.netty.channel.socket.nio.NioSocketChannel",
+   "methods": [
+    {
+     "name": "<init>",
+     "parameterTypes": []
+    }
+   ],
+   "condition": {
+    "typeReached": "NettyMain"
+   }
+  },
+  {
+   "type": "NettyMain$Server",
+   "queryAllPublicMethods": true,
+   "condition": {
+    "typeReached": "NettyMain"
+   }
+  },
+  {
+   "type": "NettyMain$Client",
+   "queryAllPublicMethods": true,
+   "condition": {
+    "typeReached": "NettyMain"
+   }
+  },
+  {
+   "type": "NettyMain$1",
+   "queryAllPublicMethods": true,
+   "condition": {
+    "typeReached": "NettyMain"
+   }
+  },
+  {
+   "type": "NettyMain$2",
+   "queryAllPublicMethods": true,
+   "condition": {
+    "typeReached": "NettyMain"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.BaseLinkedQueue",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.BaseLinkedQueue"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.BaseLinkedQueueConsumerNodeRef",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.BaseLinkedQueueConsumerNodeRef"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.BaseLinkedQueuePad0",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.BaseLinkedQueuePad0"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.BaseLinkedQueuePad1",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.BaseLinkedQueuePad1"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.BaseLinkedQueuePad2",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.BaseLinkedQueuePad2"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.BaseLinkedQueueProducerNodeRef",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.BaseLinkedQueueProducerNodeRef"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.BaseMpscLinkedArrayQueue$WeakIterator",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.BaseMpscLinkedArrayQueue$WeakIterator"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.BaseMpscLinkedArrayQueue",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.BaseMpscLinkedArrayQueue"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.BaseMpscLinkedArrayQueueColdProducerFields",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.BaseMpscLinkedArrayQueueColdProducerFields"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.BaseMpscLinkedArrayQueueConsumerFields",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.BaseMpscLinkedArrayQueueConsumerFields"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.BaseMpscLinkedArrayQueuePad1",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.BaseMpscLinkedArrayQueuePad1"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.BaseMpscLinkedArrayQueuePad2",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.BaseMpscLinkedArrayQueuePad2"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.BaseMpscLinkedArrayQueuePad3",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.BaseMpscLinkedArrayQueuePad3"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.BaseMpscLinkedArrayQueueProducerFields",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.BaseMpscLinkedArrayQueueProducerFields"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.ConcurrentCircularArrayQueue$WeakIterator",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.ConcurrentCircularArrayQueue$WeakIterator"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.ConcurrentCircularArrayQueue",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.ConcurrentCircularArrayQueue"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.ConcurrentCircularArrayQueueL0Pad",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.ConcurrentCircularArrayQueueL0Pad"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.ConcurrentSequencedCircularArrayQueue",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.ConcurrentSequencedCircularArrayQueue"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.IndexedQueueSizeUtil$IndexedQueue",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.IndexedQueueSizeUtil$IndexedQueue"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.IndexedQueueSizeUtil",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.IndexedQueueSizeUtil"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.LinkedArrayQueueUtil",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.LinkedArrayQueueUtil"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.LinkedQueueNode",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.LinkedQueueNode"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.MessagePassingQueue$Consumer",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.MessagePassingQueue$Consumer"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.MessagePassingQueue$ExitCondition",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.MessagePassingQueue$ExitCondition"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.MessagePassingQueue$Supplier",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.MessagePassingQueue$Supplier"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.MessagePassingQueue$WaitStrategy",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.MessagePassingQueue$WaitStrategy"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.MessagePassingQueue",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.MessagePassingQueue"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.MessagePassingQueueUtil",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.MessagePassingQueueUtil"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.MpmcArrayQueue",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.MpmcArrayQueue"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.MpmcArrayQueueConsumerIndexField",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.MpmcArrayQueueConsumerIndexField"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.MpmcArrayQueueL1Pad",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.MpmcArrayQueueL1Pad"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.MpmcArrayQueueL2Pad",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.MpmcArrayQueueL2Pad"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.MpmcArrayQueueL3Pad",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.MpmcArrayQueueL3Pad"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.MpmcArrayQueueProducerIndexField",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.MpmcArrayQueueProducerIndexField"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.MpscArrayQueue",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.MpscArrayQueue"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.MpscArrayQueueConsumerIndexField",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.MpscArrayQueueConsumerIndexField"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.MpscArrayQueueL1Pad",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.MpscArrayQueueL1Pad"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.MpscArrayQueueL2Pad",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.MpscArrayQueueL2Pad"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.MpscArrayQueueL3Pad",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.MpscArrayQueueL3Pad"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.MpscArrayQueueMidPad",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.MpscArrayQueueMidPad"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.MpscArrayQueueProducerIndexField",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.MpscArrayQueueProducerIndexField"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.MpscArrayQueueProducerLimitField",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.MpscArrayQueueProducerLimitField"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.MpscChunkedArrayQueue",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.MpscChunkedArrayQueue"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.MpscChunkedArrayQueueColdProducerFields",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.MpscChunkedArrayQueueColdProducerFields"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.MpscUnboundedArrayQueue",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.MpscUnboundedArrayQueue"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.QueueProgressIndicators",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.QueueProgressIndicators"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.SpscLinkedQueue",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.SpscLinkedQueue"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.atomic.AtomicQueueUtil",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.atomic.AtomicQueueUtil"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.atomic.AtomicReferenceArrayQueue$WeakIterator",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.atomic.AtomicReferenceArrayQueue$WeakIterator"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.atomic.AtomicReferenceArrayQueue",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.atomic.AtomicReferenceArrayQueue"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.atomic.BaseLinkedAtomicQueue",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.atomic.BaseLinkedAtomicQueue"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.atomic.BaseLinkedAtomicQueueConsumerNodeRef",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.atomic.BaseLinkedAtomicQueueConsumerNodeRef"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.atomic.BaseLinkedAtomicQueuePad0",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.atomic.BaseLinkedAtomicQueuePad0"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.atomic.BaseLinkedAtomicQueuePad1",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.atomic.BaseLinkedAtomicQueuePad1"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.atomic.BaseLinkedAtomicQueuePad2",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.atomic.BaseLinkedAtomicQueuePad2"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.atomic.BaseLinkedAtomicQueueProducerNodeRef",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.atomic.BaseLinkedAtomicQueueProducerNodeRef"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.atomic.BaseMpscLinkedAtomicArrayQueue$WeakIterator",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.atomic.BaseMpscLinkedAtomicArrayQueue$WeakIterator"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.atomic.BaseMpscLinkedAtomicArrayQueue",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.atomic.BaseMpscLinkedAtomicArrayQueue"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.atomic.BaseMpscLinkedAtomicArrayQueueColdProducerFields",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.atomic.BaseMpscLinkedAtomicArrayQueueColdProducerFields"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.atomic.BaseMpscLinkedAtomicArrayQueueConsumerFields",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.atomic.BaseMpscLinkedAtomicArrayQueueConsumerFields"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.atomic.BaseMpscLinkedAtomicArrayQueuePad1",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.atomic.BaseMpscLinkedAtomicArrayQueuePad1"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.atomic.BaseMpscLinkedAtomicArrayQueuePad2",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.atomic.BaseMpscLinkedAtomicArrayQueuePad2"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.atomic.BaseMpscLinkedAtomicArrayQueuePad3",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.atomic.BaseMpscLinkedAtomicArrayQueuePad3"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.atomic.BaseMpscLinkedAtomicArrayQueueProducerFields",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.atomic.BaseMpscLinkedAtomicArrayQueueProducerFields"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.atomic.LinkedQueueAtomicNode",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.atomic.LinkedQueueAtomicNode"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.atomic.MpmcAtomicArrayQueue",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.atomic.MpmcAtomicArrayQueue"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.atomic.MpmcAtomicArrayQueueConsumerIndexField",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.atomic.MpmcAtomicArrayQueueConsumerIndexField"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.atomic.MpmcAtomicArrayQueueL1Pad",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.atomic.MpmcAtomicArrayQueueL1Pad"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.atomic.MpmcAtomicArrayQueueL2Pad",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.atomic.MpmcAtomicArrayQueueL2Pad"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.atomic.MpmcAtomicArrayQueueL3Pad",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.atomic.MpmcAtomicArrayQueueL3Pad"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.atomic.MpmcAtomicArrayQueueProducerIndexField",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.atomic.MpmcAtomicArrayQueueProducerIndexField"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.atomic.MpscAtomicArrayQueue",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.atomic.MpscAtomicArrayQueue"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.atomic.MpscAtomicArrayQueueConsumerIndexField",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.atomic.MpscAtomicArrayQueueConsumerIndexField"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.atomic.MpscAtomicArrayQueueL1Pad",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.atomic.MpscAtomicArrayQueueL1Pad"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.atomic.MpscAtomicArrayQueueL2Pad",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.atomic.MpscAtomicArrayQueueL2Pad"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.atomic.MpscAtomicArrayQueueL3Pad",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.atomic.MpscAtomicArrayQueueL3Pad"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.atomic.MpscAtomicArrayQueueMidPad",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.atomic.MpscAtomicArrayQueueMidPad"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.atomic.MpscAtomicArrayQueueProducerIndexField",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.atomic.MpscAtomicArrayQueueProducerIndexField"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.atomic.MpscAtomicArrayQueueProducerLimitField",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.atomic.MpscAtomicArrayQueueProducerLimitField"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.atomic.MpscChunkedAtomicArrayQueue",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.atomic.MpscChunkedAtomicArrayQueue"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.atomic.MpscChunkedAtomicArrayQueueColdProducerFields",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.atomic.MpscChunkedAtomicArrayQueueColdProducerFields"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.atomic.MpscUnboundedAtomicArrayQueue",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.atomic.MpscUnboundedAtomicArrayQueue"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.atomic.SequencedAtomicReferenceArrayQueue",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.atomic.SequencedAtomicReferenceArrayQueue"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.atomic.SpscLinkedAtomicQueue",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.atomic.SpscLinkedAtomicQueue"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.atomic.unpadded.MpscAtomicUnpaddedArrayQueue",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.atomic.unpadded.MpscAtomicUnpaddedArrayQueue"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.atomic.unpadded.MpscAtomicUnpaddedArrayQueueConsumerIndexField",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.atomic.unpadded.MpscAtomicUnpaddedArrayQueueConsumerIndexField"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.atomic.unpadded.MpscAtomicUnpaddedArrayQueueL1Pad",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.atomic.unpadded.MpscAtomicUnpaddedArrayQueueL1Pad"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.atomic.unpadded.MpscAtomicUnpaddedArrayQueueL2Pad",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.atomic.unpadded.MpscAtomicUnpaddedArrayQueueL2Pad"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.atomic.unpadded.MpscAtomicUnpaddedArrayQueueL3Pad",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.atomic.unpadded.MpscAtomicUnpaddedArrayQueueL3Pad"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.atomic.unpadded.MpscAtomicUnpaddedArrayQueueMidPad",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.atomic.unpadded.MpscAtomicUnpaddedArrayQueueMidPad"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.atomic.unpadded.MpscAtomicUnpaddedArrayQueueProducerIndexField",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.atomic.unpadded.MpscAtomicUnpaddedArrayQueueProducerIndexField"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.atomic.unpadded.MpscAtomicUnpaddedArrayQueueProducerLimitField",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.atomic.unpadded.MpscAtomicUnpaddedArrayQueueProducerLimitField"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.unpadded.ConcurrentCircularUnpaddedArrayQueue$WeakIterator",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.unpadded.ConcurrentCircularUnpaddedArrayQueue$WeakIterator"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.unpadded.ConcurrentCircularUnpaddedArrayQueue",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.unpadded.ConcurrentCircularUnpaddedArrayQueue"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.unpadded.ConcurrentCircularUnpaddedArrayQueueL0Pad",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.unpadded.ConcurrentCircularUnpaddedArrayQueueL0Pad"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.unpadded.MpscUnpaddedArrayQueue",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.unpadded.MpscUnpaddedArrayQueue"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.unpadded.MpscUnpaddedArrayQueueConsumerIndexField",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.unpadded.MpscUnpaddedArrayQueueConsumerIndexField"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.unpadded.MpscUnpaddedArrayQueueL1Pad",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.unpadded.MpscUnpaddedArrayQueueL1Pad"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.unpadded.MpscUnpaddedArrayQueueL2Pad",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.unpadded.MpscUnpaddedArrayQueueL2Pad"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.unpadded.MpscUnpaddedArrayQueueL3Pad",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.unpadded.MpscUnpaddedArrayQueueL3Pad"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.unpadded.MpscUnpaddedArrayQueueMidPad",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.unpadded.MpscUnpaddedArrayQueueMidPad"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.unpadded.MpscUnpaddedArrayQueueProducerIndexField",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.unpadded.MpscUnpaddedArrayQueueProducerIndexField"
+   }
+  },
+  {
+   "type": "io.netty.util.internal.shaded.org.jctools.queues.unpadded.MpscUnpaddedArrayQueueProducerLimitField",
+   "allDeclaredFields": true,
+   "condition": {
+    "typeReached": "io.netty.util.internal.shaded.org.jctools.queues.unpadded.MpscUnpaddedArrayQueueProducerLimitField"
+   }
+  }
+ ]
+}

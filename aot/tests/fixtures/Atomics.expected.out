@@ -1,0 +1,8 @@
+true false true
+true false true
+120 -126 -126 2
+-2 -2 -2 5
+a b b 65535 1
+1.5 3.75 true -1.0
+false true 1.0 1.5
+true true -128 127

@@ -1,0 +1,9 @@
+TLSv1.3 TLS_AES_256_GCM_SHA384 CN=localhost, O=Test 300000 77 false
+TLSv1.2 TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384 CN=localhost, O=Test 300000 77 false
+TLSv1.3 TLS_AES_256_GCM_SHA384 CN=localhost, O=Test 300000 77 true
+TLSv1.2 TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384 CN=localhost, O=Test 300000 77 true
+TLSv1.3 SSLHandshakeException: (certificate_unknown) PKIX path building failed: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target
+server true
+200 you asked for /old  TLS_AES_256_GCM_SHA384
+200 HTTP_1_1 you asked for /new with a body
+well-known authorities true

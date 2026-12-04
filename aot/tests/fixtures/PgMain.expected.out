@@ -1,0 +1,78 @@
+key 1 Sales
+key 2 Tools
+key 3 Empty
+batch 4
+name:varchar, dept:text, pay:numeric, hired:date
+  Ada | Sales | 3100.50 | 2020-01-15
+  Céline | Tools | 2750.25 | 2019-11-30
+  Bob | Sales | 1500.00 | 2021-06-01
+  日本 😀 | null | 900.00 | null
+name:text, n:int8, total:numeric, mean:numeric
+  Empty | 0 | null | null
+  Sales | 2 | 4600.50 | 2300.250
+  Tools | 1 | 2750.25 | 2750.250
+name:varchar, r:int8
+  Bob | 1
+  Céline | 2
+  Ada | 3
+n:int4, v:int8
+  1 | 1
+  2 | 2
+  3 | 6
+  4 | 24
+  5 | 120
+  6 | 720
+-7 -2147483648 9223372036854775807 1.5 3.141592653589793 -12345678901234567890.000123 true
+tab	'quote' \ ü [0, 1, -1, 127, -128]
+2024-02-29 23:59:58.123456 1999-12-31T01:02:03.000004 2025-07-01T10:00Z
+2024-02-29 1999-12-31 01:02:03.000004 01234567-89ab-cdef-0123-456789abcdef
+[1, null, 3] [a,b, "q", null] {"a": null, "b": [1, 2.50]} org.postgresql.util.PGobject
+Integer Integer Long Float Double BigDecimal Boolean String byte[] Date Time Timestamp Timestamp UUID
+-7 -2147483648 9223372036854775807 1.5 3.141592653589793 -12345678901234567890.000123 true
+tab	'quote' \ ü [0, 1, -1, 127, -128]
+2024-02-29 23:59:58.123456 1999-12-31T01:02:03.000004 2025-07-01T10:00Z
+2024-02-29 1999-12-31 01:02:03.000004 01234567-89ab-cdef-0123-456789abcdef
+[1, null, 3] [a,b, "q", null] {"a": null, "b": [1, 2.50]} org.postgresql.util.PGobject
+Integer Integer Long Float Double BigDecimal Boolean String byte[] Date Time Timestamp Timestamp UUID
+1 years 2 days 3 hours 4 mins 5.5 secs 1 5.5 (1.5,-2.0) 1.5 x 0 true infinity 12.50 10.0.0.1/8
+23505 ERROR: duplicate key value violates unique constraint "dept_name_key"   Detail: Key (name)=(Sales) already exists. [dept_name_key]
+23514 ERROR: new row for relation "emp" violates check constraint "paid"   Detail: Failing row contains (5, Zed, null, -1.00, null). [paid]
+23503 ERROR: insert or update on table "emp" violates foreign key constraint "emp_dept_fkey"   Detail: Key (dept)=(99) is not present in table "dept". [emp_dept_fkey]
+42601 ERROR: syntax error at or near "selec"   Position: 1 [null]
+42P01 ERROR: relation "nothing" does not exist   Position: 15 [null]
+22012 ERROR: division by zero [null]
+count:int8, sum:numeric
+  4 | 16501.50
+42703 ERROR: column "nope" does not exist   Position: 8 [null]
+25P02 ERROR: current transaction is aborted, commands ignored until end of transaction block [null]
+count:int8, sum:numeric
+  4 | 8250.75
+cursor 50005000
+object 12
+copied 20000
+value 0	207
+value 1	207
+value 10	207
+42 was 21 twice 21
+notified true hello
+57014 ERROR: canceling statement due to statement timeout [null]
+57014 ERROR: canceling statement due to user request
+PostgreSQL PostgreSQL JDBC Driver 42.7.14 4
+id:bigserial:19:NO name:varchar:40:NO dept:int4:10:YES pay:numeric:10:YES hired:date:13:YES 
+Ada 1
+name:varchar
+  Ada
+  Bob
+  Céline
+  Renamed
+moves 400
+count:int8, sum:int8
+  10 | 10000
+moves 400
+count:int8, sum:int8
+  10 | 10000
+28P01 FATAL: password authentication failed for user "nimtest"
+ssl:bool, version:text
+  t | TLSv1.3
+sum:int8
+  4501500

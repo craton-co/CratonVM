@@ -1,0 +1,23 @@
+java.lang.ArrayIndexOutOfBoundsException: Index 7 out of bounds for length 5
+	at Codegen.inner(Codegen.java:122)
+	at Codegen.middle(Codegen.java:126)
+	at Codegen.outer(Codegen.java:130)
+	at Codegen.lambda$main$0(Codegen.java:190)
+	at Codegen.trace(Codegen.java:141)
+	at Codegen.main(Codegen.java:190)
+java.lang.NullPointerException: Cannot load from int array because "<parameter1>" is null
+	at Codegen.inner(Codegen.java:122)
+	at Codegen.middle(Codegen.java:126)
+	at Codegen.outer(Codegen.java:130)
+	at Codegen.lambda$main$1(Codegen.java:191)
+	at Codegen.trace(Codegen.java:141)
+	at Codegen.main(Codegen.java:191)
+java.lang.NullPointerException: Cannot invoke "Object.hashCode()" because "this.left" is null
+	at Codegen$Pair.hash(Codegen.java:135)
+	at Codegen.lambda$main$2(Codegen.java:192)
+	at Codegen.trace(Codegen.java:141)
+	at Codegen.main(Codegen.java:192)
+java.lang.NullPointerException: Cannot invoke "Object.toString()" because the return value of "Codegen$Pair.right()" is null
+	at Codegen.lambda$main$3(Codegen.java:193)
+	at Codegen.trace(Codegen.java:141)
+	at Codegen.main(Codegen.java:193)

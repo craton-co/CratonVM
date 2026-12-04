@@ -1,0 +1,30 @@
+[package]
+name = "cratonvm-jit-vulkan"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+authors.workspace = true
+license.workspace = true
+description = "Kernel-IR to SPIR-V (Vulkan compute) lowering for CratonVM GPU offload"
+readme = "README.md"
+repository.workspace = true
+homepage.workspace = true
+documentation.workspace = true
+keywords = ["vulkan", "spirv", "gpu", "arm"]
+categories = ["compilers"]
+# Withheld from crates.io at 0.3.0: early-maturity GPU/platform-glue crate.
+publish = false
+
+[dependencies]
+# The instruction list and module containers the one bytecode front end
+# produces; this crate renders them, as jit-hip and jit-opencl do.
+cratonvm-jit-cuda = { path = "../jit-cuda", version = "0.3.0" }
+thiserror = { workspace = true }
+
+[dev-dependencies]
+# The manifest test drives the real front end over jit-cuda's compiled
+# `.class` fixtures, so it needs the reader to parse them.
+cratonvm-reader = { path = "../reader", version = "0.3.0" }
+
+[lints]
+workspace = true

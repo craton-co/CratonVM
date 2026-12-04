@@ -1,0 +1,18 @@
+[0, 7, 3, 10, 6, 2, 9, 5, 1, 8, 4, 0, 7, 3, 10, 6, 2, 9, 5, 1]
+20 10 true 7
+[0, 1, 1, 2, 2, 3, 3, 4, 5, 5, 6, 6, 7, 8, 9, 9, 10, 10]
+[10, 10, 9, 9, 8]
+91
+3 1 null
+9 true
+{brown=1, dog=1, end=1, fox=1, jumps=1, lazy=1, over=1, quick=1, the=3}
+2 replaced second
+{three=[0, 3, 6, 9], odd=[1, 5, 7], even=[2, 4, 8]}
+2 true Point[x=5, y=6]
+[0, a, z] z 0
+-1
+1099511627776
+[x, y, z] y 1
+immutable
+Index 100 out of bounds for length 18
+10 [] [ab, ab, ab]

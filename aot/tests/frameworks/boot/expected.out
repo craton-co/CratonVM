@@ -1,0 +1,21 @@
+201 application/json POST /items/1 {"id":1,"name":"Hammer","price":12.50,"kind":"TOOL","since":"2024-02-29","tags":["iron","über"]}
+201 application/json POST /items/2 {"id":2,"name":"Yo-yo","price":3,"kind":"TOY","since":null,"tags":null}
+200 application/json GET  [{"id":1,"name":"Hammer","price":12.50,"kind":"TOOL","since":"2024-02-29","tags":["iron","über"]},{"id":2,"name":"Yo-yo","price":3,"kind":"TOY","since":null,"tags":null}]
+200 application/json GET  [{"id":2,"name":"Yo-yo","price":3,"kind":"TOY","since":null,"tags":null}]
+200 application/json GET  {"id":1,"name":"Hammer","price":12.50,"kind":"TOOL","since":"2024-02-29","tags":["iron","über"]}
+404 application/problem+json GET  {"detail":"no item 99","instance":"/items/99","status":404,"title":"Not Found"}
+204 - DELETE  
+WARN [DefaultHandlerExceptionResolver] Resolved [org.springframework.web.method.annotation.MethodArgumentTypeMismatchException: Method parameter 'kind': Failed to convert value of type 'java.lang.String' to required type 'shop.ShopApplication$Kind'; Failed to convert from type [java.lang.String] to type [@org.springframework.web.bind.annotation.RequestParam shop.ShopApplication$Kind] for value [NONE]]
+400 application/json GET  {T,"status":400,"error":"Bad Request","path":"/items"}
+WARN [DefaultHandlerExceptionResolver] Resolved [org.springframework.http.converter.HttpMessageNotReadableException: JSON parse error: Unexpected character ('b' (code 98)): was expecting double-quote to start property name]
+400 application/json POST  {T,"status":400,"error":"Bad Request","path":"/items"}
+200 application/json GET  {"shop":{"name":"Corner","days":7,"timeout":"PT1M30S","tags":["a","b"],"limits":{"small":1,"big":100}}}
+200 text/plain;charset=UTF-8 GET  later
+200 text/plain;charset=UTF-8 GET  visit 1 | 200 text/plain;charset=UTF-8 GET  visit 2
+200 text/plain GET  a static file
+404 application/json GET  {T,"status":404,"error":"Not Found","path":"/nowhere"}
+answered 500
+INFO [ShopApplication] sold 1 items in Corner
+WARN [ShopApplication] with a problem
+java.lang.IllegalStateException: fine
+	at shop.ShopApplication.main(ShopApplication.java:233)

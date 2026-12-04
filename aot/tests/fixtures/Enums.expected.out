@@ -1,0 +1,16 @@
+MERCURY 0 3.7030268
+EARTH 1 9.802652
+JUPITER 2 24.806177
+EARTH -1
+No enum constant Enums.Planet.PLUTO
+ADD + 13 Enums$Op
+MUL * 42 Enums$Op
+weekend weekday 4
+true
+{MON=8, FRI=6}
+[SAT, SUN] 5 [TUE, WED, THU]
+HELLO, WORLD mixed
+STRASSE σοφος
+|en_US FR
+Q true true
+true 1
