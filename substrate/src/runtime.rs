@@ -534,27 +534,34 @@ pub(crate) fn keep_interned(now: impl Fn(usize) -> usize) {
 /// `s` is a non-null string object.
 #[no_mangle]
 pub unsafe extern "C" fn cvm_rt_intern(s: *const u8) -> *const u8 {
-    static CONSTANTS: OnceLock<HashMap<(u8, &'static [u8]), usize>> = OnceLock::new();
-    let constants = CONSTANTS.get_or_init(|| {
-        let mut t = HashMap::new();
-        if let Some(meta) = gc::meta().filter(|m| !m.literals.is_null()) {
-            // SAFETY: the builder's table: a count, then string addresses.
-            unsafe {
-                for i in 0..meta.literals.read() as usize {
-                    let constant = meta.literals.add(1 + i).read() as *const u8;
-                    t.entry(string_parts(constant)).or_insert(constant as usize);
-                }
-            }
-        }
-        t
-    });
     // SAFETY: caller contract; this thread is running, so `s` does not move.
     let (coder, value) = unsafe { string_parts(s) };
-    if let Some(&constant) = constants.get(&(coder, value)) {
-        return constant as *const u8;
+    let table: &[u64] = match gc::meta().filter(|m| !m.literals.is_null()) {
+        // SAFETY: the builder's table: a count, then string addresses.
+        Some(meta) => unsafe {
+            std::slice::from_raw_parts(meta.literals.add(1), meta.literals.read() as usize)
+        },
+        None => &[],
+    };
+    // SAFETY: the table holds string objects.
+    if let Some(constant) = unsafe { image_constant(table, (coder, value)) } {
+        return constant;
     }
     let mut table = INTERNED.lock().unwrap_or_else(|p| p.into_inner());
     *table.entry((coder, value.to_vec())).or_insert(s as usize) as *const u8
+}
+
+/// The image's string constant equal to `key`, by binary search of `table`,
+/// which the builder sorts by `(coder, value)` (`Heap::literal_table`).
+///
+/// # Safety
+/// `table` holds addresses of string objects.
+unsafe fn image_constant(table: &[u64], key: (u8, &[u8])) -> Option<*const u8> {
+    // SAFETY: caller contract.
+    let i = table
+        .binary_search_by(|&c| unsafe { string_parts(c as *const u8) }.cmp(&key))
+        .ok()?;
+    Some(table[i] as *const u8)
 }
 
 /// Uncaught exception: HotSpot's report on stderr, exit status 1.

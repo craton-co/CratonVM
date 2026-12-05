@@ -259,10 +259,18 @@ impl Heap {
         self.class_table = Some(ImageObjectOffset(table));
     }
 
-    /// Lay out the table of every shared string constant.
+    /// Lay out the table of every shared string constant, sorted by
+    /// `(coder, value)` so `cvm_rt_intern` finds one by binary search.
     pub fn literal_table(&mut self) {
-        let mut literals: Vec<ImageObjectOffset> = self.strings.values().copied().collect();
-        literals.sort_unstable_by_key(|o| o.0);
+        let mut keyed: Vec<((u8, Vec<u8>), ImageObjectOffset)> = self
+            .strings
+            .iter()
+            .map(|(text, &o)| (string_value(text), o))
+            .collect();
+        // The offset breaks ties so the lowest one stays when texts collide.
+        keyed.sort_unstable_by(|a, b| (&a.0, a.1 .0).cmp(&(&b.0, b.1 .0)));
+        keyed.dedup_by(|b, a| a.0 == b.0);
+        let literals: Vec<ImageObjectOffset> = keyed.into_iter().map(|(_, o)| o).collect();
         let table = self.align();
         // Cast: string counts are far below u64::MAX.
         self.ro

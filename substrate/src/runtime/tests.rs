@@ -118,3 +118,25 @@ fn interned_strings_are_canonical_until_nothing_refers_to_them() {
     // SAFETY: a live string object.
     assert_eq!(unsafe { cvm_rt_intern(c) }, c.cast_const());
 }
+
+#[test]
+fn image_constants_are_found_by_contents() {
+    let _heap = crate::gc::TEST_HEAP
+        .lock()
+        .unwrap_or_else(|p| p.into_inner());
+    // In the builder's order: Latin-1 by bytes, then UTF-16.
+    let sorted = ["", "a", "ab", "b", "\u{E9}", "\u{3A9}"].map(|t| new_string(t.as_bytes()));
+    let table: Vec<u64> = sorted.iter().map(|&s| s as u64).collect();
+    for (i, t) in ["", "a", "ab", "b", "\u{E9}", "\u{3A9}"].iter().enumerate() {
+        let probe = new_string(t.as_bytes());
+        // SAFETY: live string objects.
+        let found = unsafe { image_constant(&table, string_parts(probe)) };
+        assert_eq!(found, Some(sorted[i].cast_const()), "{t}");
+    }
+    let missing = new_string(b"c");
+    // SAFETY: live string objects.
+    assert_eq!(
+        unsafe { image_constant(&table, string_parts(missing)) },
+        None
+    );
+}

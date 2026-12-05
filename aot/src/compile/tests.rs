@@ -26,3 +26,25 @@ fn locals_sit_below_the_frame_pointer() {
     assert_eq!(local_disp(0), -8);
     assert_eq!(local_disp(3), -32);
 }
+
+#[test]
+fn literal_table_is_sorted_by_string_contents() {
+    let mut heap = Heap::default();
+    let texts: [&[u8]; 4] = [b"b", "\u{3A9}".as_bytes(), b"a", "\u{E9}".as_bytes()];
+    let offsets: Vec<u64> = texts.iter().map(|t| heap.string(t).0).collect();
+    heap.literal_table();
+    let table = heap.literal_table.unwrap().0 as usize;
+    assert_eq!(heap.ro[table..table + 8], 4u64.to_le_bytes());
+    let order: Vec<&[u8]> = (0..texts.len())
+        .map(|i| {
+            let slot = table + 8 * (i + 1);
+            let target = heap.refs.iter().find(|r| r.0 == slot).unwrap().1 .0;
+            texts[offsets.iter().position(|&o| o == target).unwrap()]
+        })
+        .collect();
+    // Latin-1 strings by their bytes, then UTF-16 ones: `cvm_rt_intern`'s order.
+    assert_eq!(
+        order,
+        [b"a", b"b", "\u{E9}".as_bytes(), "\u{3A9}".as_bytes()]
+    );
+}
