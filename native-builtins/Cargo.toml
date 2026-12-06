@@ -218,7 +218,7 @@ cratonvm-classloading = { path = "../classloading", version = "0.3.0" }
 
 [dev-dependencies]
 cratonvm-native-builtins-jmx = { path = "../native-builtins-jmx", version = "0.3.0", features = ["management"] }
-syn = { version = "2", features = ["full", "visit"] }
+syn = { version = "3", features = ["full", "visit"] }
 cratonvm-native-api = { path = "../native-api", version = "0.3.0", features = ["test-mock"] }
 # Used by AOT + GraalVM tests for per-test tempdir isolation so
 # parallel runs cannot cross-contaminate on-disk state.

@@ -40,7 +40,7 @@ rustc-hash.workspace = true
 cratonvm-gc-core = { path = "../gc-core", version = "0.3.0", features = ["test-hooks"] }
 cratonvm-gc-g1 = { path = "../gc-g1", version = "0.3.0", features = ["test-hooks"] }
 cratonvm-gc-zgc = { path = "../gc-zgc", version = "0.3.0", features = ["test-hooks"] }
-syn = { version = "2", features = ["full", "visit"] }
+syn = { version = "3", features = ["full", "visit"] }
 cratonvm-jit = { path = "../jit", version = "0.3.0" }
 # Property-based tests for GC reachability (see tests/proptest_graph.rs).
 # Catches card-table race conditions and write-barrier completeness
