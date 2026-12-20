@@ -30,7 +30,7 @@ cratonvm-native-api = { path = "../native-api" }
 getrandom = { version = "0.4", features = ["sys_rng"] }
 num-bigint = "0.4"
 sha1-next = { package = "sha1", version = "0.11", features = ["oid"] }
-aes = "0.8"
+aes = "0.9"
 
 [lints]
 workspace = true
